@@ -37,9 +37,3 @@ Repositório dedicado aos códigos, listas de exercícios, revisões e projetos 
 | 📄 `lista funcoes.cpp` | Exercícios voltados para criação e chamada de funções. |
 
 ---
-
-## 🚀 Como Executar os Códigos
-
-1. **Clone o repositório:**
-   ```bash
-   git clone [https://github.com/luk4s1104/Programacao-Estruturada-Segundo-Semestre.git](https://github.com/luk4s1104/Programacao-Estruturada-Segundo-Semestre.git)
